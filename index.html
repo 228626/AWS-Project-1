@@ -1,0 +1,220 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Fahad Mahmood Portfolio</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <style>
+        /* Simple nav bar styling */
+        nav {
+            background: #111;
+            padding: 10px 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #f39c12;
+        }
+
+        body {
+            padding-top: 60px; /* Prevent content from being hidden under nav */
+        }
+
+        /* Tighter spacing between intro and about */
+        section.intro {
+            padding-bottom: 0;
+            margin-bottom: 0;
+        }
+
+        .intro .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        section#about {
+            padding-top: -12em;
+            margin-top: -1em; /* Pull up slightly */
+        }
+
+        /* Profile picture */
+        .intro .content img {
+            width: 200px;
+            height: auto;
+            border-radius: 100%;
+            margin-top: 1em;
+        }
+
+        /* Certification Badges */
+        .cert-badges {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 1em;
+            flex-wrap: wrap;
+        }
+
+        .cert-badges img {
+            height: 60px;
+            width: auto;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="is-preload">
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Wrapper -->
+    <div id="wrapper">
+
+        <!-- Landing / Intro -->
+        <section class="intro" id="home">
+            <header>
+                <h1>Fahad Mahmood</h1>
+                <p>Cloud & Web Enthusiast | AWS Learner</p>
+                <ul class="actions">
+                    <li><a href="#about" class="arrow scrolly"><span class="label">Next</span></a></li>
+                </ul>
+            </header>
+            <div class="content">
+                <img src="images/profile.jpg" alt="Fahad Mahmood" />
+
+                <!-- Certification Badges -->
+                <div class="cert-badges">
+                    <img src="images/aws-badge.png" alt="AWS Certification Badge" />
+                    <img src="images/security-badge.png" alt="Security Certification Badge" />
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+            <header>
+                <h2>About Me</h2>
+            </header>
+            <div class="content">
+                <p>
+    Hi, I’m <strong>Fahad Mahmood</strong>, a certified AWS Cloud Solutions Architect, CompTIA Security+ certified professional, and Google UX Design certified enthusiast. I hold a Bachelor of Science degree in Information Systems from UMBC. Currently, I work at Leidos, serving the Social Security Administration (SSA) as a Systems Administrator.
+</p>
+<p>
+    With a passion for cloud computing, cybersecurity, and user experience design, I strive to build innovative and secure solutions that drive business success. I enjoy learning new technologies and applying them in real-world scenarios, especially within AWS environments.
+</p>
+<p>
+    Outside of work, I’m an avid cricket and soccer player, always up for a game. I also have a deep love for coffee and enjoy exploring local cafés to find the perfect cup. Additionally, I am a car enthusiast with a particular admiration for BMW and Porsche models.
+</p>
+<p>
+    Feel free to explore my projects, resume, and get in touch to collaborate or connect!
+</p>
+              
+                
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <header>
+                <h2>Projects</h2>
+            </header>
+            <div class="content">
+                <p>Here are some of the projects I’ve worked on:</p>
+                <ul>
+                    <li><strong>Project 1:</strong> AWS Static Website Hosting (S3 + CloudFront)</li>
+                    <li><strong>Project 2:</strong> Data Analytics (RDS + Promethius)</li>
+                    <li><strong>Project 3:</strong> Orchestration with Kubernetes + AWS CLI </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Resume -->
+        <section id="resume">
+            <header>
+                <h2>Resume</h2>
+            </header>
+            <div class="content">
+                <p>
+                    You can view and download my resume below:
+                </p>
+                <a href="resume.pdf" class="button primary" download>Download Resume</a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <header>
+                <h2>Get in Touch</h2>
+            </header>
+            <div class="content">
+                <p>If you’d like to collaborate or just say hi, feel free to reach out!</p>
+            </div>
+            <footer>
+                <ul class="items">
+                    <li>
+                        <h3>Email</h3>
+                        <a href="mailto:leidosfahad@gmail.com">leidos.fahad@gmail.com</a>
+                    </li>
+                    <li>
+                        <h3>LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/fahad66" target="_blank">https://www.linkedin.com/in/fahad66</a>
+                    </li>
+                    <li>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/228626" target="_blank">https://github.com/228626</a>
+                    </li>
+                </ul>
+            </footer>
+        </section>
+
+        <!-- Copyright -->
+        <div class="copyright">
+            &copy; 2025 Fahad Mahmood. </a>.
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
